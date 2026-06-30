@@ -1,0 +1,21 @@
+# TruffleHog Scanner — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Data processing & Excel export
+pandas>=2.0.0
+openpyxl>=3.1.0
+tqdm
+
+# Terminal UI & progress bars
+rich>=13.7.0
+
+# NOTE: The following external tools must be installed separately (not via pip):
+#
+#   TruffleHog v3+  — https://github.com/trufflesecurity/trufflehog/releases
+#     macOS:   brew install trufflesecurity/trufflehog/trufflehog
+#     Linux:   curl -sSfL https://raw.githubusercontent.com/trufflesecurity/trufflehog/main/scripts/install.sh | sh -s -- -b /usr/local/bin
+#
+#   GitHub CLI (gh) — https://cli.github.com
+#     macOS:   brew install gh
+#     Linux:   sudo apt install gh  /  sudo dnf install gh
+#     Auth:    gh auth login
